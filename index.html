@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Template digital praktis untuk membantu pencatatan keuangan pribadi.">
+  <title>Toko Digital — Template Praktis</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="./">TOKO<span>DIGITAL</span></a>
+    <a class="nav-link" href="#produk">Produk</a>
+  </header>
+
+  <main>
+    <section class="hero">
+      <p class="eyebrow">PRODUK DIGITAL • UNDUH SETELAH PEMBAYARAN</p>
+      <h1>Kelola hal penting dengan alat yang sederhana.</h1>
+      <p class="sub">Template digital praktis, langsung bisa digunakan dan disesuaikan.</p>
+      <a class="primary" href="#produk">Lihat produk</a>
+    </section>
+
+    <section id="produk" class="products">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">KATALOG</p>
+          <h2>Produk pilihan</h2>
+        </div>
+        <span class="count" id="product-count"></span>
+      </div>
+      <div id="product-grid" class="grid" aria-live="polite"></div>
+    </section>
+
+    <section class="how">
+      <h2>Cara membeli</h2>
+      <ol>
+        <li>Pilih produk yang dibutuhkan.</li>
+        <li>Tekan tombol beli untuk membuka halaman pembayaran.</li>
+        <li>Setelah pembayaran, unduh file dari platform penjualan.</li>
+      </ol>
+      <p class="note">Pembayaran dan pengiriman otomatis harus diatur melalui platform checkout pihak ketiga. Situs statis ini tidak menyimpan data kartu, rekening, atau pembayaran.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© <span id="year"></span> Toko Digital. Kontak dan kebijakan toko perlu dilengkapi pemilik.</p>
+  </footer>
+
+  <script src="products.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
